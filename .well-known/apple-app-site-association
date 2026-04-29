@@ -1,0 +1,21 @@
+{
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appID": "Z9YYZKFR6M.com.webspero.sampleNativeModules",
+                "paths": [
+                    "/*"
+                ]
+            }
+        ]
+    },
+    "webcredentials": {
+        "apps": [
+            "Z9YYZKFR6M.com.webspero.sampleNativeModules"
+        ]
+    },
+    "appclips": {
+        "apps": []
+    }
+}
